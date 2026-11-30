@@ -10,7 +10,7 @@ test_data = {
     test_names[1]: "data/test_isolate_03.fa",  # Test no resistance
 }
 run_test_dir = "unit_tests"
-blast_out_dir = "blast_out"
+blast_out_dir = "blast_out" jjj
 
 configs = {}
 
